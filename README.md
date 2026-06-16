@@ -1,4 +1,4 @@
-# FileCases
+# FileCases - Digital Case Management, Routing, and Approval Workflow System for Offices and Organizations
 
 FileCases is a Dockerized case and file-management system for offices, labs, departments, and directorates that need a clean way to initiate, route, recommend, approve, return, print, and archive official case documents.
 
