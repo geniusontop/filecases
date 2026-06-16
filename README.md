@@ -344,4 +344,6 @@ For production use:
 
 ## License
 
-Add your preferred license before publishing publicly, for example MIT, Apache-2.0, or a private/internal-use license.
+This project is released under the MIT License. Anyone can use, copy, modify, and distribute it freely, including for personal, organizational, educational, or commercial use.
+
+See [LICENSE](LICENSE) for details.
