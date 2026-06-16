@@ -49,8 +49,8 @@ Many offices still move requests through loose email chains, handwritten notes, 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/geniusontop/filecases.git
+cd filecases
 ```
 
 ### 2. Create Environment File
